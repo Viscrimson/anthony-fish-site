@@ -85,6 +85,6 @@ mainImage: /fish-images/maleglossamia.jpg
 juvenileImage: /fish-images/babyglossamia.png
 maleImage: /fish-images/maleglossamia.jpg
 femaleImage: /fish-images/femaleglossamia.jpg
-showAdditionalPhotos: true
+showAdditionalPhotos: false
 draft: false
 ---

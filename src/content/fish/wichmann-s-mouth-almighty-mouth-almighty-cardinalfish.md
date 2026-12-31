@@ -1,6 +1,6 @@
 ---
 commonName: Wichmann's Mouth Almighty, Mouth Almighty Cardinalfish
-scientificName: Gloassamia wichmanni
+scientificName: Glossamia wichmanni
 origin: Papua, New Guinea
 temperatureRange: 72 -82 °F
 adultSize: 7 inches

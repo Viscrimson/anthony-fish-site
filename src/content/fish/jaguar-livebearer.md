@@ -2,6 +2,7 @@
 commonName: Jaguar Livebearer
 scientificName: Jenysia onca
 origin: Uruguay, Rio Yi.  Durazno collection location.
+temperatureRange: 68 - 78 °F
 adultSize: "Males:  1.6 inches, Females:  2.8 inches"
 tankSize: 20 gallon+
 foodRecommendation: High Quality Pellets, Small Live foods (daphnia & Brine Shrimp)

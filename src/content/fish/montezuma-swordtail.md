@@ -1,6 +1,6 @@
 ---
 commonName: Montezuma Swordtail
-scientificName: Xiphophorus  Montezuma "Tamasopo"
+scientificName: Xiphophorus  montezuma "Tamasopo"
 origin: Mexico, Rio Gallinas
 temperatureRange: 72 - 80 F
 adultSize: "Males: 2.5 - 3 inches (*See below), Females:  3.0 - 4.0 inches"
@@ -10,14 +10,16 @@ difficulty: Beginner to intermediate
 temperament: Peaceful, males will spar during mating.
 plantSafe: true
 invertebrateSafe: false
-juvenileAppearance: The juveniles strongly resemble adult females with the
-  exception of not having a gravid spot.
-adultMaleAppearance: Adult males will have a sword that will be much larger than
-  their bodies.  An adult male will have a sword that is commonly 2 to 2.5 times
-  it body size.  Adult males are generally smaller then they adult females in
-  body size.
-adultFemaleAppearance: Females are larger with a dark spot at their ventral
-  section.  This spot is usually an indicator that they are carrying babies.
+juvenileAppearance: >-
+  The juveniles strongly resemble adult females with the exception of not having
+  a gravid spot.
+adultMaleAppearance: >-
+  Adult males will have a sword that will be much larger than their bodies.  An
+  adult male will have a sword that is commonly 2 to 2.5 times it body size. 
+  Adult males are generally smaller then they adult females in body size.
+adultFemaleAppearance: >-
+  Females are larger with a dark spot at their ventral section.  This spot is
+  usually an indicator that they are carrying babies.
 husbandryNotes: >-
   Xiphophorus Montezumae is also known as the king of swordtail species.  It is
   a wild type of swordtail that is not mixed with a platy thus its color
@@ -82,7 +84,8 @@ husbandryNotes: >-
   require some space in order to move and movement in water currents does seem
   to be appreciated as long as its a gentle flow.   
 relatedNoteSlugs:
-  - Will hybridize with other collection locations and types of Xiphophorus,
+  - >-
+    Will hybridize with other collection locations and types of Xiphophorus,
     keep separate!
 mainImage: /fish-images/xiphophorusmontezumaethumbpic.jpg
 juvenileImage: /fish-images/xiphophorusmontezumaejuveniles.jpg

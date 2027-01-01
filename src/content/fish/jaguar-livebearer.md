@@ -79,5 +79,5 @@ juvenileImage: /fish-images/juvenilejenysiaonca.jpg
 maleImage: /fish-images/malejenysiaonca.jpg
 femaleImage: /fish-images/female-jenysiaonca.jpg
 showAdditionalPhotos: false
-draft: false
+draft: true
 ---

@@ -39,13 +39,15 @@ husbandryNotes: >-
   egg mass.  Once laid and fertilized by the male, the goby male chases away the
   female from the egg site.  There it tends to the egg mass by fanning the
   eggs.  It watches over them but can take breaks from fanning duties usually to
-  chase other fish away or to seek out foods.  When breeding was observed during
-  quanrantine it also made an attempt to distract the hobbyist swimming rapidly
-  away to distract the hobbyist from the egg site.   Gestation of the eggs is
-  quite long.  One and a half to two weeks passed before the eggs started
-  hatching.  When they hatched, the babies seemed to hatch in waves and not all
-  at once.  The male stood guard until the end guarding the egg mass not the
-  babies that were hatching.   
+  chase other fish away or to seek out foods.  When the breeding was noticed, I
+  immediately initiated a 50% water change in order to help eliminate the
+  metronizidol/praziquantel that was present in the water.   While changing the
+  water the goby male made an attempt to distract the hobbyist swimming rapidly
+  away to distract the hobbyist from the egg site.   It is a fierce and brave
+  defender of the egg mass.  Gestation of the eggs is quite long.  One and a
+  half to two weeks passed before the eggs started hatching.  When they hatched,
+  the babies seemed to hatch in waves and not all at once.  The male stood guard
+  until the end guarding the egg mass not the babies that were hatching.   
 
 
   When the pair was finally taken out of quarantine and given their own 20

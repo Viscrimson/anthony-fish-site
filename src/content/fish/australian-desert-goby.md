@@ -51,6 +51,6 @@ husbandryNotes: >-
   caves.  The gobies seemed to like the cave structures a lot.  I suspect that
   the caves will in fact  be the site where breeding occurs and I will update
   this entry once I received confirmation of this.
-showAdditionalPhotos: true
+showAdditionalPhotos: false
 draft: true
 ---

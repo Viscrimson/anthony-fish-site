@@ -32,18 +32,20 @@ husbandryNotes: >-
 
 
   This species is not difficult at all to breed.   The first breeding event
-  observed happened in quarantine.  What was observed is that the goby's look
-  for out of the way locations.  In the quarantine case they chose a spot
-  concealed by a leaf to lay the egg mass.  Once laid and fertilized by the
-  male, the goby male chases away the female from the egg site.  There it tends
-  to the egg mass by fanning the eggs.  It watches over them but can take breaks
-  from fanning duties usually to chase other fish away or to seek out foods. 
-  When breeding was observed during quanrantine it also made an attempt to
-  distract the hobbyist swimming rapidly away to distract the hobbyist from the
-  egg site.   Gestation of the eggs is quite long.  One and a half to two weeks
-  passed before the eggs started hatching.  When they hatched, the babies seemed
-  to hatch in waves and not all at once.  The male stood guard until the end
-  guarding the egg mass not the babies that were hatching.   
+  observed occurred while in quarantine.  The male colors up and flares its
+  dorsal fin while it moves in jerking motions attracting the female's
+  attention.  The male looks for out of the way locations.  In the quarantine
+  case they chose a spot on the glass that was concealed by a leaf to lay the
+  egg mass.  Once laid and fertilized by the male, the goby male chases away the
+  female from the egg site.  There it tends to the egg mass by fanning the
+  eggs.  It watches over them but can take breaks from fanning duties usually to
+  chase other fish away or to seek out foods.  When breeding was observed during
+  quanrantine it also made an attempt to distract the hobbyist swimming rapidly
+  away to distract the hobbyist from the egg site.   Gestation of the eggs is
+  quite long.  One and a half to two weeks passed before the eggs started
+  hatching.  When they hatched, the babies seemed to hatch in waves and not all
+  at once.  The male stood guard until the end guarding the egg mass not the
+  babies that were hatching.   
 
 
   When the pair was finally taken out of quarantine and given their own 20

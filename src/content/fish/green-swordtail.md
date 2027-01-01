@@ -1,6 +1,6 @@
 ---
 commonName: Green Swordtail
-scientificName: Xiphophorus Helleri "Rio atoyac"
+scientificName: Xiphophorus helleri "Rio atoyac"
 origin: Mexico, The Rio Atoyac River
 temperatureRange: 76 - 82 F
 adultSize: 4 - 5 inches
@@ -10,16 +10,18 @@ difficulty: Beginner
 temperament: Peaceful with fish and invertebrates not small enough to be easily swallowed.
 plantSafe: true
 invertebrateSafe: false
-juvenileAppearance: The juvenile form of the green swordtail is
-  indistinguishable from the female form in both color and morphology.  At the
-  fifth month, the first signs of a gonopodium begins forms.  Simultaneously the
-  sword begins to thicken and elongate.
-adultMaleAppearance: "Green and sometimes red striping, with intermitted black
-  dots speckling the flanks.  A sword that can be a little bit over as a maximum
-  of their body length can develop below the tail.  "
-adultFemaleAppearance: Females are a bit larger in  body size, a lot more
-  subdued in appearance and can also have a large spot near the anal fin when
-  carrying brood.
+juvenileAppearance: >-
+  The juvenile form of the green swordtail is indistinguishable from the female
+  form in both color and morphology.  At the fifth month, the first signs of a
+  gonopodium begins forms.  Simultaneously the sword begins to thicken and
+  elongate.
+adultMaleAppearance: >-
+  Green and sometimes red striping, with intermitted black dots speckling the
+  flanks.  A sword that can be a little bit over as a maximum of their body
+  length can develop below the tail.  
+adultFemaleAppearance: >-
+  Females are a bit larger in  body size, a lot more subdued in appearance and
+  can also have a large spot near the anal fin when carrying brood.
 maleFemaleDifferences: See Above
 husbandryNotes: >-
   When I first acquired my line of Green Swordtails, Xiphophorus Helleri "Rio
